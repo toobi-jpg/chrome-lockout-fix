@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chrome-lockout-fix"
+version = "1.0.0"
+description = "Stops automated Chrome and Edge from locking your Windows account. For Playwright, Selenium and any other tool that starts them."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["windows", "account-lockout", "4625", "playwright", "selenium", "chrome", "edge", "chromium", "testing"]
+urls.Repository = "https://github.com/toobi-jpg/chrome-lockout-fix"
+
+[tool.setuptools]
+py-modules = ["chrome_lockout_fix"]

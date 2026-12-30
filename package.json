@@ -1,0 +1,23 @@
+{
+  "name": "chrome-lockout-fix",
+  "version": "1.0.0",
+  "description": "Stops automated Chrome and Edge from locking your Windows account. For Playwright, Puppeteer and any other tool that starts them.",
+  "keywords": ["windows", "account-lockout", "4625", "playwright", "puppeteer", "chrome", "edge", "chromium", "testing"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/toobi-jpg/chrome-lockout-fix.git" },
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./register": "./register.js"
+  },
+  "bin": { "chrome-lockout-fix": "cli.js" },
+  "files": ["index.js", "index.d.ts", "register.js", "cli.js"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/unit.test.js",
+    "test:browsers": "npm test && node test/browsers.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "puppeteer-core": "^26.3.0"
+  }
+}
